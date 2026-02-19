@@ -9,32 +9,25 @@ Buildroot is used to build the Linux image for the target hardware.
 A Raspberry Pi 4B board is used as the target hardware.
 
 # Open Source Projects Used
-TBD: Mention any open source project content you intend to use with the project, beyond the base platform buildroot/yocto packages already used in assignments.
+There is no additional open source component used in this project, other than the buildroot project.
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar componets either partially or completely.
+The previous assignments are used in this project, including but not limited to aesdsocket and aesdchar componets.
 
 # New Content
-TBD: Mention the new content you plan to cover with your assignment, separating between items we've discussed in class already but not included in previous assignments and items we have not yet discussed in class.
+The new content outside the previous assignment is to cross-compile Linux image for Raspberry Pi target.
 
 # Shared Material
-TBD: Detail any portion of the project leveraged from other coursework or using [components from previous semesters](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki) by yourself or others.
+The following project was used in this project:
+
+https://github.com/leekoei/aesd-assignment-leekoei
+
+https://github.com/cu-ecen-aeld/assignment-5-leekoei
 
 # Source Code Organization
-TBD: Modify the content below:
+Buildroot Repository will be hosted at https://github.com/cu-ecen-aeld/assignment-5-leekoei
 
-Buildroot or Yocto Repository will be hosted at [TBD]
-
-ApplicationX code will be hosted in in a repository at [TBD]
-
-We request X additional repositories for application Y and Z.
-
-# Group Overview
-TBD: Fill in this section for group projects, delete it for individual projects
-
-## Team project members:
-
-TBD: list members.  List high level role in the project for each member
+Application code will be hosted in in a repository at https://github.com/leekoei/aesd-assignment-leekoei
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+TBD
