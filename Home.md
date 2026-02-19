@@ -1,6 +1,5 @@
 # Overview
-TBD: Add your project overview, including goals and motivation.
-Include at least one block diagram showing all hardware components and interactions.
+This project updated the Assignment 9 from the course "Linux Kernel Programming and Introduction to Yocto Project", and make the buildroot target device as the Raspberry Pi 4B. Another laptop or Raspberry Pi is used to  run the test script for verification. 
 
 
 # Target Build System
