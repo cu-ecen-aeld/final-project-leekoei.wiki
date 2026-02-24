@@ -1,6 +1,8 @@
 # Overview
 This project updated the Assignment 9 from the course "Linux Kernel Programming and Introduction to Yocto Project", and make the buildroot target device as the Raspberry Pi 4B. Another laptop or Raspberry Pi is used to  run the test script for verification. 
 
+![rpi-project](https://github.com/user-attachments/assets/0bac7ac9-78e7-438f-adab-08b195b9f1e4)
+
 
 # Target Build System
 Buildroot is used to build the Linux image for the target hardware.
