@@ -37,3 +37,14 @@ This is an individual project.
 # Schedule Page
 The shared schedule page is located at:
 https://github.com/users/leekoei/projects/1/views/6?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C261228922%2C%22Linked+pull+requests%22%2C%22Sub-issues+progress%22%5D&groupedBy%5BcolumnId%5D=261228922
+
+# Sprint Summary
+## Sprint 1
+The two tasks in this sprint were completed. The summary can be found at:
+https://github.com/cu-ecen-aeld/final-project-leekoei/tree/main/sprint-1
+
+Commits in this sprint:
+
+https://github.com/cu-ecen-aeld/assignment-5-leekoei/commit/ed0a9ba600aca3484553f529d1b66119545fe542
+https://github.com/cu-ecen-aeld/assignment-5-leekoei/commit/fc47b04043f6497a9054981da494cc43e2b12449
+https://github.com/leekoei/aesd-assignment-leekoei/commit/cc7cf3c0aeb308a02510247bae6318dd001369b2
