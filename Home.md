@@ -3,6 +3,13 @@ This project updated the Assignment 9 from the course "Linux Kernel Programming 
 
 ![rpi-project](https://github.com/user-attachments/assets/0bac7ac9-78e7-438f-adab-08b195b9f1e4)
 
+The Raspberry Pi 4B unit that runs the Buildroot generated Linux image is connected to a Raspberry Pi touch screen:
+![Raspberry-Pi-4B](https://github.com/cu-ecen-aeld/final-project-leekoei/blob/main/pics/IMG_1694.jpeg)
+This unit is connected to the WiFi router through an Ethernet cable to provide wired connection.
+
+Another Raspberry Pi 5 was used to run the test scripts. This unit has the Raspberry Pi OS 64-bit running, and connected to the same network with Wi-Fi connection:
+![Raspberry-Pi-5](https://github.com/cu-ecen-aeld/final-project-leekoei/blob/main/pics/IMG_1697.jpeg)
+
 
 # Target Build System
 Buildroot is used to build the Linux image for the target hardware.
