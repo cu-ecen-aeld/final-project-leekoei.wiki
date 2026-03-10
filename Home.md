@@ -48,7 +48,7 @@ https://github.com/users/leekoei/projects/1/views/6?visibleFields=%5B%22Title%22
 # Sprint Summary
 ## Sprint 1
 The two tasks in this sprint were completed. The summary can be found at:
-https://github.com/cu-ecen-aeld/final-project-leekoei/tree/main/sprint-1
+https://github.com/cu-ecen-aeld/final-project-leekoei/blob/sprint-3/sprint-1/report-sprint-1.md
 
 Commits in this sprint:
 
@@ -57,3 +57,11 @@ https://github.com/cu-ecen-aeld/assignment-5-leekoei/commit/ed0a9ba600aca3484553
 https://github.com/cu-ecen-aeld/assignment-5-leekoei/commit/fc47b04043f6497a9054981da494cc43e2b12449
 
 https://github.com/leekoei/aesd-assignment-leekoei/commit/cc7cf3c0aeb308a02510247bae6318dd001369b2
+
+## Sprint 2
+The two tasks in this sprint were completed. The summary can be found at:
+https://github.com/cu-ecen-aeld/final-project-leekoei/blob/sprint-3/sprint-2/report-sprint-2.md
+
+Commits in this sprint:
+
+https://github.com/cu-ecen-aeld/assignment-5-leekoei/commit/00861c43203af3528b077f97969e1ad00682bb56
