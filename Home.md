@@ -43,7 +43,8 @@ This is an individual project.
 
 # Schedule Page
 The shared schedule page is located at:
-https://github.com/users/leekoei/projects/1/views/6?visibleFields=%5B%22Title%22%2C%22Assignees%22%2C%22Status%22%2C261228922%2C%22Linked+pull+requests%22%2C%22Sub-issues+progress%22%5D&groupedBy%5BcolumnId%5D=261228922
+
+https://github.com/users/leekoei/projects/1
 
 # Sprint Summary
 ## Sprint 1
