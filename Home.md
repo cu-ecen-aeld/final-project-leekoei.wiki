@@ -67,3 +67,10 @@ https://github.com/cu-ecen-aeld/final-project-leekoei/blob/sprint-3/sprint-2/rep
 Commits in this sprint:
 
 https://github.com/cu-ecen-aeld/assignment-5-leekoei/commit/00861c43203af3528b077f97969e1ad00682bb56
+
+## Sprint 3
+The task in this sprint was completed. The summary can be found at:
+
+https://github.com/cu-ecen-aeld/final-project-leekoei/blob/main/sprint-3/report-sprint-3.md
+
+This sprint is final test on hardware, and no new commit created.
